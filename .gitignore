@@ -1,0 +1,22 @@
+# Credentials — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data and logs (can get large)
+logs/*.log
+data/*.csv
+data/*.json
+
+# OS
+.DS_Store
+Thumbs.db
